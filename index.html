@@ -1,143 +1,60 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Поиск • Вопросы • Познание</title>
-  <style>
-    :root {
-      --bg: #07070b;
-      --text: #f0f0f5;
-      --muted: #a8a8b8;
-      --accent: #5b8cff;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    /* ===== HERO ===== */
-    .hero {
-      position: relative;
-      height: 100vh;
-      min-height: 700px;
-      background-image: url('hero.jpg'); /* <-- сюда положи свою картинку */
-      background-size: cover;
-      background-position: center;
-      display: flex;
-      align-items: flex-end;
-      overflow: hidden;
-    }
-
-    /* Затемнение снизу, чтобы текст читался */
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        to top,
-        rgba(7, 7, 11, 0.92) 0%,
-        rgba(7, 7, 11, 0.4) 45%,
-        rgba(7, 7, 11, 0.15) 100%
-      );
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 2rem 5rem;
-      width: 100%;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.8rem, 6vw, 4.8rem);
-      font-weight: 700;
-      letter-spacing: -0.04em;
-      line-height: 1.1;
-      margin-bottom: 1.2rem;
-      max-width: 700px;
-    }
-
-    .hero p {
-      font-size: 1.25rem;
-      color: var(--muted);
-      max-width: 520px;
-      margin-bottom: 2.5rem;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 0.9rem 1.8rem;
-      background: var(--accent);
-      color: white;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 500;
-      transition: all 0.2s;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.1);
-    }
-
-    /* ===== CONTENT ===== */
-    .content {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 6rem 2rem;
-    }
-
-    .content h2 {
-      font-size: 2rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .content p {
-      color: var(--muted);
-      font-size: 1.1rem;
-      max-width: 650px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 3rem 1rem;
-      color: #666;
-      font-size: 0.9rem;
-      border-top: 1px solid #1a1a22;
-    }
-  </style>
-</head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MyPath — reflections on life, philosophy, faith, history and finding your own direction.">
+<title>MyPath — Search. Think. Find Your Path.</title>
+<style>
+:root{--bg:#090d18;--panel:#151d2d;--text:#f2f1ed;--muted:#b6bdcc;--gold:#d5a56d;--line:rgba(191,204,226,.17);--max:1180px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--text);background:var(--bg);line-height:1.65}
+a{color:inherit}.header{position:absolute;inset:0 0 auto;z-index:5;background:linear-gradient(180deg,rgba(5,8,15,.8),transparent);border-bottom:1px solid var(--line)}
+.nav{max-width:var(--max);margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:1.6rem;font-weight:bold;text-decoration:none;letter-spacing:-.04em;display:flex;align-items:center;gap:10px}
+.mark{width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:1.3rem}
+.links{display:flex;gap:28px;list-style:none}.links a{text-decoration:none;color:#e0e4ec;font: .95rem Arial,sans-serif}.links a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;text-decoration:none;font:600 .95rem Arial,sans-serif;transition:.2s}
+.primary{background:linear-gradient(135deg,#edc28b,#b9814b);color:#17120d}.outline{border:1px solid #aeb8c9;color:white;background:rgba(8,13,24,.25)}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.hero{min-height:680px;display:flex;align-items:flex-end;position:relative;background:linear-gradient(90deg,rgba(5,8,15,.72),rgba(5,8,15,.2)),linear-gradient(0deg,#090d18,transparent 58%),url('mypath-banner.jpg') center 42%/cover no-repeat,#101b30}
+.hero-inner{max-width:var(--max);width:100%;margin:auto;padding:180px 24px 70px}
+.eyebrow{font:700 .76rem Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.06;letter-spacing:-.045em;font-weight:500;max-width:800px;text-shadow:0 3px 25px #0008}
+.hero p{font:1.15rem/1.65 Arial,sans-serif;color:#e0e3ea;max-width:650px;margin:20px 0 28px}.actions{display:flex;gap:13px;flex-wrap:wrap}
+.section{max-width:var(--max);margin:auto;padding:76px 24px}.heading{text-align:center;max-width:720px;margin:0 auto 38px}.heading p{font:1rem/1.7 Arial,sans-serif;color:var(--muted);margin-top:12px}
+h2{font-size:clamp(2rem,4vw,3rem);font-weight:500;line-height:1.15}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.card{min-height:195px;padding:24px 21px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#192234,#0f1522);text-decoration:none;transition:.2s}
+.card:hover{transform:translateY(-5px);border-color:#d5a56d99}.icon{font-size:2rem;color:var(--gold);margin-bottom:13px}.card h3{font-size:1.25rem;font-weight:500;margin-bottom:7px}.card p{font: .92rem/1.55 Arial,sans-serif;color:var(--muted)}
+.quote{border-block:1px solid var(--line);background:linear-gradient(100deg,#1f2f48b8,#101725)}
+.quote-inner{max-width:900px;margin:auto;padding:55px 24px;text-align:center}.quote blockquote{font-size:clamp(1.4rem,3vw,2.1rem);font-style:italic;line-height:1.4}.quote p{font: .8rem Arial,sans-serif;color:var(--gold);letter-spacing:.15em;text-transform:uppercase;margin-top:16px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about p{font:1rem/1.8 Arial,sans-serif;color:var(--muted);margin-top:14px}
+.visual{min-height:290px;border:1px solid var(--line);border-radius:16px;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 45%,#c99a6238,transparent 27%),radial-gradient(ellipse,#395b8b88,#0d1422 68%)}
+.visual strong{display:block;font-size:5rem;color:var(--gold)}.visual span{font: .85rem Arial,sans-serif;letter-spacing:.12em}
+.contact{text-align:center}.contact p{font:1rem Arial,sans-serif;color:var(--muted);margin:12px auto 23px}
+footer{text-align:center;padding:25px;color:#929bad;border-top:1px solid var(--line);font: .85rem Arial,sans-serif}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
+@media(max-width:620px){.links{display:none}.nav{padding:14px 18px}.hero{min-height:610px;background-position:35% center}.hero-inner{padding:145px 20px 55px}.section{padding:58px 20px}.cards{grid-template-columns:1fr}.card{min-height:150px}}
+</style></head>
 <body>
-
-  <!-- HERO с твоей картинкой -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Искать.<br>Спрашивать.<br>Понимать.</h1>
-      <p>Между ночным столом и бесконечностью вселенной — пространство для вопросов.</p>
-      <a href="#start" class="btn">Начать путь</a>
-    </div>
-  </section>
-
-  <section class="content" id="start">
-    <h2>Здесь будет основной контент</h2>
-    <p>Можешь дальше писать текст, добавлять секции, карточки и всё, что нужно.</p>
-  </section>
-
-  <footer>
-    © 2026 • Поиск и вопросы
-  </footer>
-
-</body>
-</html>
+<header class="header"><nav class="nav" aria-label="Main navigation">
+<a class="brand" href="#top"><span class="mark">✧</span>MyPath</a>
+<ul class="links"><li><a href="#topics">Topics</a></li><li><a href="#thoughts">Thoughts</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn primary" href="#topics">Explore</a></nav></header>
+<main id="top">
+<section class="hero"><div class="hero-inner"><div class="eyebrow">A space for reflection and discovery</div>
+<h1>Search. Think.<br>Find Your Path.</h1>
+<p>Ideas, stories and reflections about life, meaning, history, faith and the choices that shape our journey.</p>
+<div class="actions"><a class="btn primary" href="#topics">Explore Topics</a><a class="btn outline" href="#about">Our Purpose</a></div></div></section>
+<section class="section" id="topics"><div class="heading"><div class="eyebrow">Explore the questions that matter</div><h2>Every path begins with a question.</h2><p>Discover different perspectives, learn from the past and make room for thoughtful reflection.</p></div>
+<div class="cards">
+<a class="card" href="#thoughts"><div class="icon">✧</div><h3>Thoughts & Philosophy</h3><p>Ideas about existence, meaning, wisdom and the human experience.</p></a>
+<a class="card" href="#thoughts"><div class="icon">⌖</div><h3>Finding Direction</h3><p>Choices, purpose, personal growth and discovering your own path.</p></a>
+<a class="card" href="#thoughts"><div class="icon">◈</div><h3>History & Civilizations</h3><p>People, cultures and events that continue to shape our world.</p></a>
+<a class="card" href="#thoughts"><div class="icon">☼</div><h3>Faith & Inner Life</h3><p>Belief, spirituality, conscience and questions beyond the everyday.</p></a>
+</div></section>
+<section class="quote" id="thoughts"><div class="quote-inner"><blockquote>“The important thing is not to stop questioning. Curiosity has its own reason for existing.”</blockquote><p>A reminder to keep searching</p></div></section>
+<section class="section" id="about"><div class="about"><div><div class="eyebrow">About MyPath</div><h2>A place to pause, reflect and explore.</h2><p>MyPath is a space for thoughtful articles and ideas about the questions people encounter throughout life.</p><p>It brings together philosophy, history, culture, faith and personal reflection — not to provide every answer, but to encourage curiosity and independent thought.</p></div><div class="visual"><div><strong>✧</strong><span>YOUR JOURNEY. YOUR QUESTIONS. YOUR PATH.</span></div></div></div></section>
+<section class="section contact" id="contact"><div class="eyebrow">Stay curious</div><h2>Every journey starts somewhere.</h2><p>Explore an idea, read a story, or follow a question that matters to you.</p><a class="btn primary" href="#topics">Start Exploring</a></section>
+</main><footer>© 2026 MyPath. A space for thought, discovery and direction.</footer>
+</body></html>
